@@ -1,0 +1,2314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Spanco Kidswear – Premium cotton & handloom clothing for kids 0–16 years. Shop daily wear, ethnic, party wear & summer collections.">
+<meta name="keywords" content="kids clothing, baby clothes, children fashion, ethnic wear kids, party wear kids, cotton kidswear India">
+<title>Spanco Kidswear – Pure Cotton Clothing for Kids 0–16 Years</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #FF6B8A;
+    --primary-light: #FFD6DF;
+    --primary-dark: #E0486A;
+    --secondary: #FFB347;
+    --secondary-light: #FFE5B4;
+    --accent: #6BCFB0;
+    --accent-light: #C8F0E8;
+    --purple: #A78BFA;
+    --purple-light: #EDE9FE;
+    --sky: #60C8F5;
+    --sky-light: #DBEAFE;
+    --bg: #FFF8F9;
+    --surface: #FFFFFF;
+    --text: #2D2235;
+    --text-muted: #6B5F72;
+    --text-light: #9E8FA7;
+    --border: #F0E4E8;
+    --shadow: 0 4px 24px rgba(255,107,138,0.10);
+    --shadow-hover: 0 8px 32px rgba(255,107,138,0.18);
+    --radius: 20px;
+    --radius-sm: 12px;
+    --radius-pill: 50px;
+    --font-display: 'Baloo 2', cursive;
+    --font-body: 'Nunito', sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  /* ===== PAGES ===== */
+  .page { display: none; animation: fadeIn 0.4s ease; }
+  .page.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: sticky; top: 0; z-index: 999;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1.5px solid var(--border);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px;
+  }
+
+  .logo {
+    font-family: var(--font-display);
+    font-size: 1.7rem; font-weight: 800;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .logo span { color: var(--secondary); }
+  .logo-icon { font-size: 1.4rem; }
+
+  .nav-links {
+    display: flex; gap: 4px; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--text-muted);
+    font-weight: 600; font-size: 0.92rem;
+    padding: 8px 14px; border-radius: var(--radius-pill);
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+  .nav-links a:hover { background: var(--primary-light); color: var(--primary); }
+
+  .nav-actions { display: flex; gap: 8px; align-items: center; }
+  .nav-btn {
+    background: none; border: none; cursor: pointer;
+    font-size: 1.25rem; padding: 8px; border-radius: 50%;
+    transition: background 0.2s; position: relative;
+  }
+  .nav-btn:hover { background: var(--primary-light); }
+  .badge {
+    position: absolute; top: 2px; right: 2px;
+    background: var(--primary); color: white;
+    font-size: 0.6rem; font-weight: 700;
+    width: 16px; height: 16px;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: white; border: none; cursor: pointer;
+    font-family: var(--font-body); font-weight: 700;
+    padding: 10px 22px; border-radius: var(--radius-pill);
+    font-size: 0.9rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 14px rgba(255,107,138,0.35);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,107,138,0.45); }
+  .btn-secondary {
+    background: white; color: var(--primary);
+    border: 2px solid var(--primary);
+    cursor: pointer; font-family: var(--font-body);
+    font-weight: 700; padding: 10px 22px;
+    border-radius: var(--radius-pill); font-size: 0.9rem;
+    transition: all 0.2s;
+  }
+  .btn-secondary:hover { background: var(--primary-light); }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, #FFF0F4 0%, #FFF8E8 50%, #F0F8FF 100%);
+    min-height: 560px;
+    display: flex; align-items: center;
+    position: relative; overflow: hidden;
+    padding: 60px 5%;
+  }
+  .hero-content { max-width: 560px; z-index: 2; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--primary-light); color: var(--primary);
+    font-weight: 700; font-size: 0.8rem;
+    padding: 6px 14px; border-radius: var(--radius-pill);
+    margin-bottom: 18px; text-transform: uppercase; letter-spacing: 0.05em;
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: 3.4rem; font-weight: 800;
+    line-height: 1.1; margin-bottom: 16px;
+    color: var(--text);
+  }
+  .hero h1 em { color: var(--primary); font-style: normal; }
+  .hero p {
+    font-size: 1.05rem; color: var(--text-muted);
+    line-height: 1.7; margin-bottom: 32px;
+  }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-visual {
+    position: absolute; right: 4%; bottom: 0;
+    width: 420px; height: 520px;
+    display: flex; align-items: flex-end; justify-content: center;
+  }
+  .hero-float {
+    position: absolute;
+    background: white; border-radius: var(--radius);
+    padding: 12px 16px;
+    box-shadow: var(--shadow);
+    font-size: 0.82rem; font-weight: 700;
+    display: flex; align-items: center; gap: 8px;
+    animation: float 3s ease-in-out infinite;
+  }
+  .hero-float:nth-child(1) { top: 60px; right: 20px; color: var(--primary); animation-delay: 0s; }
+  .hero-float:nth-child(2) { top: 160px; left: 10px; color: var(--accent); animation-delay: 1s; }
+  .hero-float:nth-child(3) { bottom: 120px; right: 30px; color: var(--secondary); animation-delay: 2s; }
+  @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+  .hero-big-circle {
+    width: 380px; height: 380px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-light), var(--secondary-light));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12rem;
+  }
+
+  /* ===== SLIDER DOTS ===== */
+  .hero-slides { position: relative; }
+  .slide-dots {
+    display: flex; gap: 8px; margin-top: 28px;
+  }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--border); border: none; cursor: pointer;
+    transition: all 0.3s;
+  }
+  .dot.active { width: 24px; border-radius: 4px; background: var(--primary); }
+
+  /* ===== CATEGORIES ===== */
+  .section { padding: 64px 5%; }
+  .section-header {
+    text-align: center; margin-bottom: 40px;
+  }
+  .section-tag {
+    display: inline-block;
+    background: var(--primary-light); color: var(--primary);
+    font-weight: 700; font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.08em; padding: 5px 14px; border-radius: var(--radius-pill);
+    margin-bottom: 10px;
+  }
+  .section h2 {
+    font-family: var(--font-display);
+    font-size: 2.2rem; font-weight: 800; color: var(--text);
+    margin-bottom: 8px;
+  }
+  .section h2 span { color: var(--primary); }
+  .section-sub { color: var(--text-muted); font-size: 1rem; }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+  }
+  .category-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px 16px;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+    box-shadow: var(--shadow);
+  }
+  .category-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-hover);
+  }
+  .cat-icon {
+    font-size: 3rem; margin-bottom: 12px;
+    display: block;
+    transition: transform 0.3s;
+  }
+  .category-card:hover .cat-icon { transform: scale(1.15) rotate(5deg); }
+  .cat-name {
+    font-family: var(--font-display);
+    font-weight: 700; font-size: 1.05rem;
+    color: var(--text); margin-bottom: 4px;
+  }
+  .cat-count { color: var(--text-light); font-size: 0.82rem; }
+
+  /* ===== PRODUCTS ===== */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+  }
+  .product-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    border: 1.5px solid var(--border);
+    transition: all 0.3s;
+    position: relative;
+  }
+  .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+  .product-img {
+    height: 220px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 6rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .product-img.pink { background: linear-gradient(135deg, #FFE4EE, #FFD0DF); }
+  .product-img.blue { background: linear-gradient(135deg, #E0F0FF, #C8E4FF); }
+  .product-img.green { background: linear-gradient(135deg, #DFFAF0, #C5F0E0); }
+  .product-img.yellow { background: linear-gradient(135deg, #FFF8D4, #FFEEAA); }
+  .product-img.purple { background: linear-gradient(135deg, #F0EAFF, #E2D4FF); }
+  .product-img.orange { background: linear-gradient(135deg, #FFEEDD, #FFDDBB); }
+
+  .product-badge {
+    position: absolute; top: 12px; left: 12px;
+    background: var(--primary); color: white;
+    font-size: 0.72rem; font-weight: 700;
+    padding: 4px 10px; border-radius: var(--radius-pill);
+  }
+  .product-badge.sale { background: #FF4466; }
+  .product-badge.new { background: var(--accent); }
+  .product-badge.hot { background: var(--secondary); color: var(--text); }
+
+  .wishlist-btn {
+    position: absolute; top: 12px; right: 12px;
+    background: white; border: none; border-radius: 50%;
+    width: 36px; height: 36px; font-size: 1rem;
+    cursor: pointer; box-shadow: var(--shadow);
+    transition: all 0.2s;
+  }
+  .wishlist-btn:hover { transform: scale(1.15); background: var(--primary-light); }
+
+  .product-info { padding: 16px; }
+  .product-name {
+    font-weight: 700; font-size: 0.95rem; margin-bottom: 4px;
+    color: var(--text);
+  }
+  .product-sub { color: var(--text-muted); font-size: 0.8rem; margin-bottom: 10px; }
+  .product-price {
+    display: flex; align-items: center; gap: 8px;
+  }
+  .price-new {
+    font-family: var(--font-display);
+    font-size: 1.2rem; font-weight: 700; color: var(--primary);
+  }
+  .price-old {
+    font-size: 0.88rem; color: var(--text-light);
+    text-decoration: line-through;
+  }
+  .price-off {
+    background: #FFF0D4; color: #C47000;
+    font-size: 0.72rem; font-weight: 700;
+    padding: 2px 8px; border-radius: var(--radius-pill);
+  }
+  .product-actions { display: flex; gap: 8px; margin-top: 12px; }
+  .add-to-cart {
+    flex: 1; background: var(--primary); color: white;
+    border: none; border-radius: var(--radius-pill);
+    padding: 10px; font-family: var(--font-body);
+    font-weight: 700; font-size: 0.85rem;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .add-to-cart:hover { background: var(--primary-dark); transform: scale(1.02); }
+
+  .stars { color: #FFB347; font-size: 0.82rem; margin-bottom: 6px; }
+
+  /* ===== PROMO BANNER ===== */
+  .promo-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+    margin-top: 0;
+  }
+  .promo-card {
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    display: flex; flex-direction: column;
+    position: relative; overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  .promo-card:hover { transform: scale(1.02); }
+  .promo-card.pink-promo { background: linear-gradient(135deg, #FFE0EA, #FFB8CC); }
+  .promo-card.blue-promo { background: linear-gradient(135deg, #D8EDFF, #B0D8FF); }
+  .promo-tag {
+    font-size: 0.75rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--primary); margin-bottom: 8px;
+  }
+  .promo-card.blue-promo .promo-tag { color: var(--sky); }
+  .promo-title {
+    font-family: var(--font-display);
+    font-size: 1.8rem; font-weight: 800;
+    color: var(--text); margin-bottom: 6px;
+  }
+  .promo-sub { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 18px; }
+  .promo-emoji {
+    position: absolute; right: 24px; bottom: 20px;
+    font-size: 5rem; opacity: 0.4;
+  }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .testimonial-card {
+    background: white; border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow);
+    border-left: 4px solid var(--primary);
+  }
+  .testimonial-card:nth-child(2) { border-left-color: var(--accent); }
+  .testimonial-card:nth-child(3) { border-left-color: var(--secondary); }
+  .t-text { color: var(--text-muted); font-size: 0.92rem; line-height: 1.7; margin-bottom: 16px; }
+  .t-author { display: flex; align-items: center; gap: 10px; }
+  .t-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: var(--primary-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+  }
+  .t-name { font-weight: 700; font-size: 0.9rem; }
+  .t-loc { font-size: 0.78rem; color: var(--text-light); }
+
+  /* ===== NEWSLETTER ===== */
+  .newsletter {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border-radius: 32px; padding: 56px 5%;
+    text-align: center; margin: 0 5% 64px;
+    position: relative; overflow: hidden;
+  }
+  .newsletter::before {
+    content: '👶🎀👗🧸';
+    font-size: 5rem; opacity: 0.1;
+    position: absolute; top: -10px; right: 20px; letter-spacing: 8px;
+  }
+  .newsletter h2 {
+    font-family: var(--font-display);
+    font-size: 2.2rem; font-weight: 800; color: white; margin-bottom: 8px;
+  }
+  .newsletter p { color: rgba(255,255,255,0.82); margin-bottom: 28px; font-size: 1rem; }
+  .newsletter-form {
+    display: flex; gap: 10px; max-width: 480px; margin: 0 auto;
+  }
+  .newsletter-form input {
+    flex: 1; padding: 14px 20px; border: none;
+    border-radius: var(--radius-pill); font-family: var(--font-body);
+    font-size: 0.95rem; outline: none;
+  }
+  .newsletter-form button {
+    background: var(--secondary); color: var(--text);
+    font-family: var(--font-body); font-weight: 700;
+    padding: 14px 28px; border: none; border-radius: var(--radius-pill);
+    cursor: pointer; font-size: 0.95rem; transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .newsletter-form button:hover { transform: translateY(-2px); }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--text); color: white;
+    padding: 56px 5% 28px;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px; margin-bottom: 40px;
+  }
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 1.5rem; font-weight: 800; color: var(--primary);
+    margin-bottom: 12px;
+  }
+  .footer-desc { color: rgba(255,255,255,0.6); font-size: 0.88rem; line-height: 1.7; margin-bottom: 20px; }
+  .social-links { display: flex; gap: 10px; }
+  .social-btn {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    border: none; cursor: pointer; font-size: 1rem;
+    transition: all 0.2s; display: flex; align-items: center; justify-content: center;
+  }
+  .social-btn:hover { background: var(--primary); }
+  .footer-col h4 {
+    font-weight: 700; margin-bottom: 16px; font-size: 0.95rem;
+    color: white;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 10px; }
+  .footer-col a {
+    color: rgba(255,255,255,0.6); text-decoration: none;
+    font-size: 0.88rem; transition: color 0.2s; cursor: pointer;
+  }
+  .footer-col a:hover { color: var(--primary); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+    color: rgba(255,255,255,0.5); font-size: 0.82rem;
+  }
+
+  /* ===== CATEGORY PAGE ===== */
+  .cat-page-header {
+    background: linear-gradient(135deg, #FFF0F4, #FFF8E8);
+    padding: 48px 5%; margin-bottom: 0;
+  }
+  .cat-page-header h1 {
+    font-family: var(--font-display);
+    font-size: 2.4rem; font-weight: 800; margin-bottom: 8px;
+  }
+  .breadcrumb { color: var(--text-muted); font-size: 0.88rem; }
+  .breadcrumb span { color: var(--primary); font-weight: 600; }
+
+  .shop-layout {
+    display: grid; grid-template-columns: 260px 1fr;
+    gap: 32px; padding: 40px 5%;
+  }
+  .sidebar { position: sticky; top: 84px; height: fit-content; }
+  .filter-card {
+    background: white; border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow);
+    margin-bottom: 20px;
+  }
+  .filter-title {
+    font-weight: 700; font-size: 0.95rem; margin-bottom: 16px;
+    padding-bottom: 10px; border-bottom: 1.5px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .filter-options { display: flex; flex-direction: column; gap: 10px; }
+  .filter-option {
+    display: flex; align-items: center; gap: 10px;
+    cursor: pointer; font-size: 0.88rem; color: var(--text-muted);
+    transition: color 0.2s;
+  }
+  .filter-option:hover { color: var(--primary); }
+  .filter-option input[type="checkbox"] { accent-color: var(--primary); width: 16px; height: 16px; }
+  .filter-chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 14px; border-radius: var(--radius-pill);
+    font-size: 0.8rem; font-weight: 600;
+    background: var(--primary-light); color: var(--primary);
+    border: none; cursor: pointer; margin: 4px;
+    transition: all 0.2s;
+  }
+  .filter-chip.active, .filter-chip:hover {
+    background: var(--primary); color: white;
+  }
+
+  .shop-main {}
+  .shop-toolbar {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+  }
+  .results-count { color: var(--text-muted); font-size: 0.9rem; }
+  .sort-select {
+    padding: 10px 16px; border-radius: var(--radius-pill);
+    border: 1.5px solid var(--border); font-family: var(--font-body);
+    font-size: 0.88rem; color: var(--text); cursor: pointer; outline: none;
+    background: white;
+  }
+
+  /* ===== PRODUCT DETAIL ===== */
+  .detail-layout {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 48px; padding: 40px 5%;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .detail-images {}
+  .main-image {
+    border-radius: var(--radius);
+    height: 420px; display: flex; align-items: center;
+    justify-content: center; font-size: 10rem;
+    margin-bottom: 16px; cursor: zoom-in;
+    background: linear-gradient(135deg, #FFE4EE, #FFD0DF);
+    transition: transform 0.3s;
+  }
+  .main-image:hover { transform: scale(1.02); }
+  .thumb-row { display: flex; gap: 12px; }
+  .thumb {
+    width: 72px; height: 72px; border-radius: var(--radius-sm);
+    border: 2px solid var(--border); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; transition: all 0.2s;
+  }
+  .thumb.active, .thumb:hover { border-color: var(--primary); }
+
+  .detail-info {}
+  .detail-info h1 {
+    font-family: var(--font-display);
+    font-size: 2rem; font-weight: 800; margin-bottom: 8px;
+  }
+  .rating-row { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .rating-stars { color: #FFB347; font-size: 1rem; }
+  .rating-count { color: var(--text-muted); font-size: 0.85rem; }
+  .detail-price {
+    display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px;
+  }
+  .detail-price .price-new { font-size: 2rem; }
+  .detail-price .price-old { font-size: 1.1rem; }
+  .detail-divider { height: 1.5px; background: var(--border); margin: 20px 0; }
+
+  .option-label {
+    font-weight: 700; font-size: 0.88rem;
+    margin-bottom: 10px; color: var(--text);
+  }
+  .size-options { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  .size-btn {
+    padding: 8px 16px; border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border); background: white;
+    font-family: var(--font-body); font-weight: 600; font-size: 0.88rem;
+    cursor: pointer; transition: all 0.2s; color: var(--text);
+  }
+  .size-btn.active, .size-btn:hover { border-color: var(--primary); background: var(--primary-light); color: var(--primary); }
+
+  .color-options { display: flex; gap: 10px; margin-bottom: 20px; }
+  .color-dot {
+    width: 32px; height: 32px; border-radius: 50%;
+    border: 3px solid transparent; cursor: pointer;
+    transition: all 0.2s;
+  }
+  .color-dot.active { border-color: var(--text); transform: scale(1.15); }
+
+  .stock-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #DFFAF0; color: #0A7A50;
+    font-size: 0.82rem; font-weight: 700;
+    padding: 6px 14px; border-radius: var(--radius-pill); margin-bottom: 20px;
+  }
+  .detail-actions { display: flex; gap: 12px; margin-bottom: 24px; }
+  .btn-cart {
+    flex: 1; background: var(--primary); color: white;
+    border: none; border-radius: var(--radius-pill);
+    padding: 14px; font-family: var(--font-body);
+    font-weight: 700; font-size: 1rem; cursor: pointer;
+    transition: all 0.2s; box-shadow: 0 4px 14px rgba(255,107,138,0.35);
+  }
+  .btn-cart:hover { background: var(--primary-dark); transform: translateY(-2px); }
+  .btn-wishlist {
+    padding: 14px 18px; border-radius: var(--radius-pill);
+    border: 2px solid var(--border); background: white;
+    font-size: 1.2rem; cursor: pointer; transition: all 0.2s;
+  }
+  .btn-wishlist:hover { border-color: var(--primary); background: var(--primary-light); }
+
+  .product-specs { background: var(--bg); border-radius: var(--radius-sm); padding: 16px; }
+  .spec-row { display: flex; justify-content: space-between; padding: 8px 0; font-size: 0.88rem; border-bottom: 1px solid var(--border); }
+  .spec-row:last-child { border-bottom: none; }
+  .spec-key { color: var(--text-muted); }
+  .spec-val { font-weight: 600; }
+
+  /* ===== CART ===== */
+  .cart-layout {
+    display: grid; grid-template-columns: 1fr 360px;
+    gap: 32px; padding: 40px 5%;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .cart-item {
+    background: white; border-radius: var(--radius);
+    padding: 20px; display: flex; gap: 16px;
+    box-shadow: var(--shadow); margin-bottom: 16px;
+    align-items: center;
+  }
+  .cart-item-img {
+    width: 80px; height: 80px; border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.5rem; flex-shrink: 0;
+    background: linear-gradient(135deg, #FFE4EE, #FFD0DF);
+  }
+  .cart-item-info { flex: 1; }
+  .cart-item-name { font-weight: 700; margin-bottom: 4px; }
+  .cart-item-meta { color: var(--text-muted); font-size: 0.82rem; margin-bottom: 10px; }
+  .qty-control {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .qty-btn {
+    width: 28px; height: 28px; border-radius: 50%;
+    border: 1.5px solid var(--border); background: white;
+    cursor: pointer; font-size: 1rem; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .qty-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .qty-num { font-weight: 700; font-size: 0.95rem; min-width: 20px; text-align: center; }
+  .remove-btn {
+    background: none; border: none; cursor: pointer;
+    color: var(--text-light); font-size: 1.1rem; transition: color 0.2s;
+  }
+  .remove-btn:hover { color: #FF4466; }
+
+  .order-summary {
+    background: white; border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow); height: fit-content;
+    position: sticky; top: 84px;
+  }
+  .order-summary h3 {
+    font-family: var(--font-display);
+    font-weight: 700; font-size: 1.2rem; margin-bottom: 20px;
+  }
+  .summary-row {
+    display: flex; justify-content: space-between;
+    padding: 10px 0; font-size: 0.9rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .summary-row.total {
+    font-weight: 700; font-size: 1.05rem; color: var(--primary);
+    border-bottom: none; margin-top: 4px;
+  }
+  .summary-row .label { color: var(--text-muted); }
+  .coupon-row {
+    display: flex; gap: 8px; margin: 16px 0;
+  }
+  .coupon-input {
+    flex: 1; padding: 10px 14px; border-radius: var(--radius-pill);
+    border: 1.5px solid var(--border); font-family: var(--font-body);
+    font-size: 0.88rem; outline: none;
+  }
+  .coupon-input:focus { border-color: var(--primary); }
+  .coupon-btn {
+    background: var(--primary-light); color: var(--primary);
+    border: none; border-radius: var(--radius-pill);
+    padding: 10px 18px; font-family: var(--font-body);
+    font-weight: 700; font-size: 0.85rem; cursor: pointer;
+  }
+  .savings-badge {
+    background: #DFFAF0; color: #0A7A50;
+    font-size: 0.82rem; font-weight: 700;
+    padding: 8px 14px; border-radius: var(--radius-sm);
+    text-align: center; margin: 12px 0;
+  }
+
+  /* ===== CHECKOUT ===== */
+  .checkout-layout {
+    display: grid; grid-template-columns: 1fr 360px;
+    gap: 32px; padding: 40px 5%;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .checkout-section {
+    background: white; border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow); margin-bottom: 20px;
+  }
+  .checkout-section h3 {
+    font-family: var(--font-display);
+    font-weight: 700; font-size: 1.1rem;
+    margin-bottom: 20px; padding-bottom: 12px;
+    border-bottom: 1.5px solid var(--border);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .step-num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--primary); color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.82rem; font-weight: 700; flex-shrink: 0;
+  }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-label { font-size: 0.82rem; font-weight: 600; color: var(--text-muted); }
+  .form-input {
+    padding: 12px 16px; border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border); font-family: var(--font-body);
+    font-size: 0.92rem; outline: none; transition: border 0.2s;
+    color: var(--text);
+  }
+  .form-input:focus { border-color: var(--primary); }
+
+  .payment-options { display: flex; flex-direction: column; gap: 12px; }
+  .payment-option {
+    border: 2px solid var(--border); border-radius: var(--radius-sm);
+    padding: 14px 16px; cursor: pointer; transition: all 0.2s;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .payment-option.selected, .payment-option:hover {
+    border-color: var(--primary); background: var(--primary-light);
+  }
+  .payment-icon { font-size: 1.5rem; }
+  .payment-name { font-weight: 700; font-size: 0.92rem; }
+  .payment-desc { font-size: 0.78rem; color: var(--text-muted); }
+  .payment-radio {
+    width: 18px; height: 18px; border-radius: 50%;
+    border: 2px solid var(--border); margin-left: auto;
+    transition: all 0.2s; flex-shrink: 0;
+  }
+  .payment-option.selected .payment-radio {
+    border-color: var(--primary); background: var(--primary);
+  }
+
+  /* ===== AUTH PAGE ===== */
+  .auth-page {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #FFF0F4 0%, #FFF8E8 100%);
+    padding: 40px 20px;
+  }
+  .auth-card {
+    background: white; border-radius: var(--radius);
+    padding: 40px; max-width: 420px; width: 100%;
+    box-shadow: 0 16px 48px rgba(255,107,138,0.15);
+  }
+  .auth-logo {
+    font-family: var(--font-display);
+    font-size: 1.8rem; font-weight: 800; color: var(--primary);
+    text-align: center; margin-bottom: 6px;
+  }
+  .auth-sub { text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-bottom: 30px; }
+  .auth-tabs { display: flex; margin-bottom: 24px; background: var(--bg); border-radius: var(--radius-pill); padding: 4px; }
+  .auth-tab {
+    flex: 1; text-align: center; padding: 10px;
+    border-radius: var(--radius-pill); font-weight: 700;
+    cursor: pointer; transition: all 0.3s; font-size: 0.9rem;
+    border: none; background: none; font-family: var(--font-body);
+    color: var(--text-muted);
+  }
+  .auth-tab.active { background: white; color: var(--primary); box-shadow: var(--shadow); }
+  .auth-form { display: flex; flex-direction: column; gap: 14px; }
+  .divider {
+    display: flex; align-items: center; gap: 12px;
+    margin: 12px 0; color: var(--text-light); font-size: 0.82rem;
+  }
+  .divider::before, .divider::after {
+    content: ''; flex: 1; height: 1px; background: var(--border);
+  }
+  .social-auth { display: flex; gap: 10px; }
+  .social-auth-btn {
+    flex: 1; padding: 12px; border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border); background: white;
+    font-family: var(--font-body); font-weight: 600; font-size: 0.88rem;
+    cursor: pointer; transition: all 0.2s; display: flex;
+    align-items: center; justify-content: center; gap: 8px;
+  }
+  .social-auth-btn:hover { border-color: var(--primary); background: var(--primary-light); }
+
+  /* ===== DASHBOARD ===== */
+  .dashboard-layout {
+    display: grid; grid-template-columns: 240px 1fr;
+    gap: 32px; padding: 40px 5%;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .dashboard-sidebar {
+    background: white; border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow); height: fit-content;
+    position: sticky; top: 84px;
+  }
+  .user-avatar {
+    width: 64px; height: 64px; border-radius: 50%;
+    background: var(--primary-light); display: flex;
+    align-items: center; justify-content: center;
+    font-size: 2rem; margin: 0 auto 12px;
+  }
+  .user-name {
+    text-align: center; font-weight: 700; margin-bottom: 4px;
+  }
+  .user-email { text-align: center; color: var(--text-muted); font-size: 0.82rem; margin-bottom: 20px; }
+  .dash-nav { list-style: none; }
+  .dash-nav li {
+    border-radius: var(--radius-sm); margin-bottom: 4px;
+  }
+  .dash-nav a {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 14px; border-radius: var(--radius-sm);
+    text-decoration: none; color: var(--text-muted);
+    font-weight: 600; font-size: 0.9rem; cursor: pointer;
+    transition: all 0.2s;
+  }
+  .dash-nav a:hover, .dash-nav a.active {
+    background: var(--primary-light); color: var(--primary);
+  }
+
+  /* ===== ORDER TRACKING ===== */
+  .tracking-card {
+    background: white; border-radius: var(--radius);
+    padding: 32px; box-shadow: var(--shadow); max-width: 700px; margin: 40px auto;
+  }
+  .tracking-steps {
+    position: relative; padding: 20px 0;
+  }
+  .tracking-steps::before {
+    content: ''; position: absolute;
+    left: 24px; top: 32px; bottom: 32px;
+    width: 3px; background: var(--border);
+    border-radius: 3px;
+  }
+  .tracking-step {
+    display: flex; gap: 20px; align-items: flex-start;
+    margin-bottom: 28px; position: relative;
+  }
+  .step-icon {
+    width: 48px; height: 48px; border-radius: 50%;
+    background: var(--border); display: flex; align-items: center;
+    justify-content: center; font-size: 1.2rem; z-index: 1; flex-shrink: 0;
+    border: 3px solid white; transition: all 0.3s;
+  }
+  .step-icon.done { background: var(--accent); }
+  .step-icon.active { background: var(--primary); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(255,107,138,0.4)} 50%{box-shadow:0 0 0 12px rgba(255,107,138,0)} }
+  .step-content {}
+  .step-title { font-weight: 700; font-size: 0.95rem; margin-bottom: 2px; }
+  .step-date { color: var(--text-muted); font-size: 0.82rem; }
+  .step-desc { color: var(--text-light); font-size: 0.82rem; margin-top: 4px; }
+
+  /* ===== ABOUT PAGE ===== */
+  .about-hero {
+    background: linear-gradient(135deg, #FFF0F4, #FFF8E8);
+    padding: 80px 5%; text-align: center;
+  }
+  .about-hero h1 {
+    font-family: var(--font-display);
+    font-size: 3rem; font-weight: 800; margin-bottom: 16px;
+  }
+  .about-hero p { max-width: 600px; margin: 0 auto; color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; }
+  .values-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px; padding: 0 5%;
+  }
+  .value-card {
+    background: white; border-radius: var(--radius);
+    padding: 28px 20px; text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .value-icon { font-size: 2.5rem; margin-bottom: 12px; }
+  .value-title { font-weight: 700; font-size: 1rem; margin-bottom: 6px; }
+  .value-desc { color: var(--text-muted); font-size: 0.85rem; line-height: 1.6; }
+
+  /* ===== CONTACT PAGE ===== */
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 40px; padding: 60px 5%;
+  }
+  .contact-info h2 {
+    font-family: var(--font-display);
+    font-size: 2rem; font-weight: 800; margin-bottom: 16px;
+  }
+  .contact-info p { color: var(--text-muted); line-height: 1.8; margin-bottom: 28px; }
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 14px;
+    margin-bottom: 20px;
+  }
+  .contact-item-icon {
+    width: 44px; height: 44px; border-radius: var(--radius-sm);
+    background: var(--primary-light); display: flex;
+    align-items: center; justify-content: center;
+    font-size: 1.2rem; flex-shrink: 0;
+  }
+  .contact-item-text h4 { font-weight: 700; margin-bottom: 2px; font-size: 0.9rem; }
+  .contact-item-text p { color: var(--text-muted); font-size: 0.85rem; margin: 0; }
+  .map-placeholder {
+    background: linear-gradient(135deg, #E8F4FF, #D0E8FF);
+    border-radius: var(--radius); height: 200px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem; margin-top: 20px;
+    cursor: pointer; transition: transform 0.2s;
+  }
+  .map-placeholder:hover { transform: scale(1.02); }
+  .contact-form-card {
+    background: white; border-radius: var(--radius);
+    padding: 32px; box-shadow: var(--shadow);
+  }
+  .contact-form-card h3 {
+    font-family: var(--font-display);
+    font-weight: 700; font-size: 1.3rem; margin-bottom: 20px;
+  }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+    background: var(--text); color: white;
+    padding: 14px 24px; border-radius: var(--radius-sm);
+    font-weight: 600; font-size: 0.9rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    transform: translateY(100px); opacity: 0;
+    transition: all 0.3s;
+    display: flex; align-items: center; gap: 10px;
+    max-width: 320px;
+  }
+  .toast.show { transform: translateY(0); opacity: 1; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .hero h1 { font-size: 2.4rem; }
+    .hero-visual { display: none; }
+    .shop-layout { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .detail-layout, .cart-layout, .checkout-layout { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .dashboard-layout { grid-template-columns: 1fr; }
+    .promo-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    nav { padding: 0 4%; }
+    .nav-links { display: none; }
+    .hero { padding: 48px 4%; }
+    .hero h1 { font-size: 2rem; }
+    .section { padding: 48px 4%; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: 1fr; }
+    .newsletter-form { flex-direction: column; }
+  }
+
+  /* ===== MISC ===== */
+  .page-header-inner {
+    padding: 48px 5%;
+    background: linear-gradient(135deg, #FFF0F4, #FFF8E8);
+  }
+  .page-header-inner h1 {
+    font-family: var(--font-display);
+    font-size: 2.2rem; font-weight: 800;
+  }
+
+  .empty-cart {
+    text-align: center; padding: 80px 20px;
+    background: white; border-radius: var(--radius); box-shadow: var(--shadow);
+  }
+  .empty-cart .emoji { font-size: 4rem; margin-bottom: 16px; }
+  .empty-cart h3 {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: 1.5rem; margin-bottom: 8px;
+  }
+  .empty-cart p { color: var(--text-muted); margin-bottom: 24px; }
+
+  .success-page {
+    text-align: center; padding: 80px 5%;
+    max-width: 600px; margin: 0 auto;
+  }
+  .success-icon { font-size: 5rem; margin-bottom: 20px; animation: bounce 1s ease; }
+  @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-20px)} }
+  .success-page h2 {
+    font-family: var(--font-display);
+    font-size: 2rem; font-weight: 800; margin-bottom: 10px; color: var(--accent);
+  }
+  .success-page p { color: var(--text-muted); margin-bottom: 30px; }
+  .order-id-badge {
+    background: var(--primary-light); color: var(--primary);
+    font-weight: 700; font-size: 0.9rem;
+    padding: 10px 20px; border-radius: var(--radius-pill);
+    display: inline-block; margin-bottom: 28px;
+  }
+
+  .hot-tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    background: #FFE0E8; color: var(--primary);
+    font-size: 0.72rem; font-weight: 700;
+    padding: 3px 10px; border-radius: var(--radius-pill);
+    margin-left: 6px; vertical-align: middle;
+  }
+
+  .trust-bar {
+    background: var(--text); padding: 16px 5%;
+    display: flex; gap: 32px; justify-content: center;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex; align-items: center; gap: 10px;
+    color: rgba(255,255,255,0.85); font-size: 0.85rem; font-weight: 600;
+  }
+  .trust-icon { font-size: 1.2rem; }
+
+  .features-bar {
+    background: white; border-bottom: 1.5px solid var(--border);
+    padding: 20px 5%;
+    display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;
+  }
+  .feature-item {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 0.85rem; font-weight: 600; color: var(--text-muted);
+  }
+  .feature-icon {
+    width: 36px; height: 36px; border-radius: var(--radius-sm);
+    background: var(--primary-light); display: flex;
+    align-items: center; justify-content: center; font-size: 1rem;
+  }
+</style>
+</head>
+<body>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span id="toast-icon">✅</span>
+  <span id="toast-msg">Added to cart!</span>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo" onclick="navigate('home')">
+    <span class="logo-icon">🧸</span>
+    Spanco<span>Kids</span>wear
+  </div>
+  <ul class="nav-links">
+    <li><a onclick="navigate('home')">Home</a></li>
+    <li><a onclick="navigate('shop')">Shop</a></li>
+    <li><a onclick="navigate('about')">About</a></li>
+    <li><a onclick="navigate('contact')">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" onclick="navigate('shop')" title="Search">🔍</button>
+    <button class="nav-btn" onclick="navigate('wishlist')" title="Wishlist">
+      🤍
+      <span class="badge" id="wishlist-badge">2</span>
+    </button>
+    <button class="nav-btn" onclick="navigate('cart')" title="Cart">
+      🛒
+      <span class="badge" id="cart-badge">3</span>
+    </button>
+    <button class="btn-primary" onclick="navigate('auth')" id="auth-btn">Login</button>
+  </div>
+</nav>
+
+<!-- ===================== HOME PAGE ===================== -->
+<div id="page-home" class="page active">
+
+  <!-- Trust bar -->
+  <div class="trust-bar">
+    <div class="trust-item"><span class="trust-icon">🌿</span> 100% Pure Cotton</div>
+    <div class="trust-item"><span class="trust-icon">🚚</span> Free Delivery ₹499+</div>
+    <div class="trust-item"><span class="trust-icon">↩️</span> Easy 7-Day Returns</div>
+    <div class="trust-item"><span class="trust-icon">🔒</span> Secure Payments</div>
+    <div class="trust-item"><span class="trust-icon">⭐</span> 50,000+ Happy Families</div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🎉 Summer Sale – Upto 50% OFF</div>
+      <h1>Dress Your Little <em>Stars</em> in Pure Comfort</h1>
+      <p>Premium cotton & handloom clothing crafted for babies to teens. Safe, soft, and stylishly adorable for every occasion.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="navigate('shop')">Shop Now 🛍️</button>
+        <button class="btn-secondary" onclick="navigate('about')">Our Story</button>
+      </div>
+      <div class="slide-dots" style="margin-top:28px;">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-float" style="top:60px;right:20px;">🎀 Girls Collection</div>
+      <div class="hero-float" style="top:170px;left:0px;">🎨 New Arrival</div>
+      <div class="hero-float" style="bottom:140px;right:10px;">⭐ 4.9/5 Rating</div>
+      <div class="hero-big-circle">👗</div>
+    </div>
+  </section>
+
+  <!-- Features bar -->
+  <div class="features-bar">
+    <div class="feature-item"><div class="feature-icon">🌿</div> Handloom Fabrics</div>
+    <div class="feature-item"><div class="feature-icon" style="background:var(--accent-light)">👶</div> Newborn to 16 Yrs</div>
+    <div class="feature-item"><div class="feature-icon" style="background:var(--secondary-light)">🎨</div> 200+ Designs</div>
+    <div class="feature-item"><div class="feature-icon" style="background:var(--purple-light)">💰</div> Best Price Guarantee</div>
+    <div class="feature-item"><div class="feature-icon" style="background:var(--sky-light)">🏆</div> Award-winning Brand</div>
+  </div>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-tag">Browse by Category</div>
+      <h2>Shop by <span>Style</span></h2>
+      <p class="section-sub">Find the perfect outfit for every little personality</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">👦</span>
+        <div class="cat-name">Boys Wear</div>
+        <div class="cat-count">142 Products</div>
+      </div>
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">👧</span>
+        <div class="cat-name">Girls Wear</div>
+        <div class="cat-count">186 Products</div>
+      </div>
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">👶</span>
+        <div class="cat-name">Newborn</div>
+        <div class="cat-count">96 Products</div>
+      </div>
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">🥻</span>
+        <div class="cat-name">Ethnic Wear</div>
+        <div class="cat-count">124 Products</div>
+      </div>
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">🎉</span>
+        <div class="cat-name">Party Wear</div>
+        <div class="cat-count">88 Products</div>
+      </div>
+      <div class="category-card" onclick="navigate('shop')">
+        <span class="cat-icon">☀️</span>
+        <div class="cat-name">Summer Special</div>
+        <div class="cat-count">110 Products</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Products -->
+  <section class="section" style="padding-top:0;">
+    <div class="section-header">
+      <div class="section-tag">This Week's Picks</div>
+      <h2>Trending <span>Products</span></h2>
+    </div>
+    <div class="products-grid" id="trending-grid"></div>
+  </section>
+
+  <!-- Promo Banners -->
+  <section class="section" style="padding-top:0;">
+    <div class="promo-grid">
+      <div class="promo-card pink-promo" onclick="navigate('shop')">
+        <div class="promo-tag">🎉 Special Offer</div>
+        <div class="promo-title">Ethnic Wear<br>Flat 40% OFF</div>
+        <div class="promo-sub">Kurtas, Lehengas & More for Festivals</div>
+        <button class="btn-primary" style="align-self:flex-start;margin-top:4px;">Explore →</button>
+        <div class="promo-emoji">🥻</div>
+      </div>
+      <div class="promo-card blue-promo" onclick="navigate('shop')">
+        <div class="promo-tag" style="color:#1E6FA8;">🌟 New Arrival</div>
+        <div class="promo-title">Summer<br>Collection</div>
+        <div class="promo-sub">Light & breathable cotton for hot days</div>
+        <button class="btn-secondary" style="align-self:flex-start;margin-top:4px;">Shop Now →</button>
+        <div class="promo-emoji">☀️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot Selling -->
+  <section class="section" style="padding-top:0;background:linear-gradient(135deg,#FFF8E8,#FFF0F4);margin:0;padding-left:0;padding-right:0;padding-bottom:64px;padding-top:64px;">
+    <div class="section-header" style="padding:0 5%;">
+      <div class="section-tag" style="background:var(--secondary-light);color:#8B5E00;">🔥 Hot Right Now</div>
+      <h2>Hot <span>Selling</span> Items</h2>
+      <p class="section-sub">Parents are loving these – grab yours before they sell out!</p>
+    </div>
+    <div class="products-grid" id="hot-grid" style="padding:0 5%;"></div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-tag">❤️ Reviews</div>
+      <h2>Happy <span>Families</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="t-text">"Ordered a kurta set for my son's cousin wedding – the fabric quality was absolutely stunning! So soft and the stitching was perfect. Will definitely order again for every occasion!"</div>
+        <div class="t-author">
+          <div class="t-avatar">👩</div>
+          <div>
+            <div class="t-name">Priya Sharma</div>
+            <div class="t-loc">📍 Mumbai</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="t-text">"Best kidswear brand! My daughter loves the frocks from Spanco – she refuses to wear anything else now 😄 Great quality, fair pricing, and fast delivery to Pune!"</div>
+        <div class="t-author">
+          <div class="t-avatar">👩‍🦱</div>
+          <div>
+            <div class="t-name">Meena Kulkarni</div>
+            <div class="t-loc">📍 Pune</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="t-text">"I was skeptical at first buying online, but Spanco Kidswear exceeded every expectation. The newborn set I got was so gentle on my baby's skin. Pure cotton promise is REAL!"</div>
+        <div class="t-author">
+          <div class="t-avatar">👨</div>
+          <div>
+            <div class="t-name">Rahul Verma</div>
+            <div class="t-loc">📍 Delhi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <div style="padding:0 0 64px;">
+    <div class="newsletter">
+      <h2>Get 10% OFF Your First Order! 🎁</h2>
+      <p>Subscribe to our newsletter for exclusive deals, new arrivals & style tips</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address">
+        <button onclick="showToast('🎉 Welcome! Your 10% coupon is on its way!')">Subscribe</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">🧸 SpancoKidswear</div>
+        <div class="footer-desc">Premium cotton & handloom clothing for children aged 0–16 years. Crafted with love, delivered with care across India.</div>
+        <div class="social-links">
+          <button class="social-btn" onclick="showToast('📸 Follow us on Instagram!')">📸</button>
+          <button class="social-btn" onclick="showToast('💬 Chat on WhatsApp!')">💬</button>
+          <button class="social-btn" onclick="showToast('👍 Find us on Facebook!')">👍</button>
+          <button class="social-btn" onclick="showToast('▶️ Watch on YouTube!')">▶️</button>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a onclick="navigate('home')">Home</a></li>
+          <li><a onclick="navigate('shop')">Shop All</a></li>
+          <li><a onclick="navigate('about')">About Us</a></li>
+          <li><a onclick="navigate('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a onclick="navigate('shop')">Boys Wear</a></li>
+          <li><a onclick="navigate('shop')">Girls Wear</a></li>
+          <li><a onclick="navigate('shop')">Newborn</a></li>
+          <li><a onclick="navigate('shop')">Ethnic Wear</a></li>
+          <li><a onclick="navigate('shop')">Party Wear</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Policies</h4>
+        <ul>
+          <li><a onclick="showToast('📄 Privacy Policy page coming soon')">Privacy Policy</a></li>
+          <li><a onclick="showToast('📄 Return Policy page coming soon')">Return Policy</a></li>
+          <li><a onclick="showToast('📄 Shipping Info page coming soon')">Shipping Info</a></li>
+          <li><a onclick="showToast('📄 Terms & Conditions page coming soon')">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Spanco Kidswear. All rights reserved.</span>
+      <span>Made with ❤️ for kids across India</span>
+      <div style="display:flex;gap:6px;">
+        <span style="font-size:1.3rem;">💳</span>
+        <span style="font-size:1.3rem;">📱</span>
+        <span style="font-size:1.3rem;">🏦</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ===================== SHOP PAGE ===================== -->
+<div id="page-shop" class="page">
+  <div class="cat-page-header">
+    <div class="breadcrumb">Home > <span>All Products</span></div>
+    <h1 style="font-family:var(--font-display);font-size:2.4rem;font-weight:800;margin-top:8px;">All Kids Clothing 👗</h1>
+    <p style="color:var(--text-muted);margin-top:6px;">Discover 500+ products for your little ones</p>
+  </div>
+
+  <div class="shop-layout">
+    <!-- Sidebar Filters -->
+    <aside class="sidebar">
+      <div class="filter-card">
+        <div class="filter-title">Age Group</div>
+        <div style="display:flex;flex-wrap:wrap;">
+          <button class="filter-chip active">All Ages</button>
+          <button class="filter-chip">0–1 Yr</button>
+          <button class="filter-chip">1–5 Yrs</button>
+          <button class="filter-chip">5–10 Yrs</button>
+          <button class="filter-chip">10–16 Yrs</button>
+        </div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Fabric</div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox" checked> Pure Cotton</label>
+          <label class="filter-option"><input type="checkbox"> Handloom</label>
+          <label class="filter-option"><input type="checkbox"> Cotton Blend</label>
+          <label class="filter-option"><input type="checkbox"> Organic Cotton</label>
+        </div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Price Range</div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox"> Under ₹299</label>
+          <label class="filter-option"><input type="checkbox" checked> ₹299 – ₹599</label>
+          <label class="filter-option"><input type="checkbox"> ₹599 – ₹999</label>
+          <label class="filter-option"><input type="checkbox"> Above ₹999</label>
+        </div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Size</div>
+        <div style="display:flex;flex-wrap:wrap;">
+          <button class="filter-chip">XS</button>
+          <button class="filter-chip">S</button>
+          <button class="filter-chip active">M</button>
+          <button class="filter-chip">L</button>
+          <button class="filter-chip">XL</button>
+          <button class="filter-chip">XXL</button>
+        </div>
+      </div>
+      <div class="filter-card">
+        <div class="filter-title">Category</div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox" checked> All</label>
+          <label class="filter-option"><input type="checkbox"> Boys Wear</label>
+          <label class="filter-option"><input type="checkbox"> Girls Wear</label>
+          <label class="filter-option"><input type="checkbox"> Newborn</label>
+          <label class="filter-option"><input type="checkbox"> Ethnic Wear</label>
+          <label class="filter-option"><input type="checkbox"> Party Wear</label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Products -->
+    <div class="shop-main">
+      <div class="shop-toolbar">
+        <div class="results-count">Showing <strong>24</strong> of 500+ products</div>
+        <div style="display:flex;gap:10px;align-items:center;">
+          <span style="font-size:0.85rem;color:var(--text-muted);">Sort by:</span>
+          <select class="sort-select">
+            <option>Popularity</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest First</option>
+            <option>Rating</option>
+          </select>
+        </div>
+      </div>
+      <div class="products-grid" id="shop-grid"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <button class="btn-secondary" onclick="showToast('📦 Loading more products...')">Load More Products</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer minimal -->
+  <div style="text-align:center;padding:32px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear — Made with ❤️ for Kids across India
+  </div>
+</div>
+
+<!-- ===================== PRODUCT DETAIL PAGE ===================== -->
+<div id="page-product" class="page">
+  <div style="padding:12px 5%;background:white;border-bottom:1.5px solid var(--border);">
+    <span class="breadcrumb">Home > Shop > <span style="color:var(--primary);font-weight:600;">Girls Floral Frock</span></span>
+  </div>
+  <div class="detail-layout">
+    <div class="detail-images">
+      <div class="main-image" id="main-img">👗</div>
+      <div class="thumb-row">
+        <div class="thumb active" onclick="selectThumb(this,'👗','pink')">👗</div>
+        <div class="thumb" onclick="selectThumb(this,'🎀','pink')">🎀</div>
+        <div class="thumb" onclick="selectThumb(this,'✨','yellow')">✨</div>
+        <div class="thumb" onclick="selectThumb(this,'🌸','green')">🌸</div>
+      </div>
+    </div>
+
+    <div class="detail-info">
+      <h1>Girls Floral Summer Frock</h1>
+      <div class="rating-row">
+        <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+        <span class="rating-count">4.8 (247 reviews)</span>
+        <span class="hot-tag">🔥 Hot</span>
+      </div>
+      <div class="detail-price">
+        <span class="price-new">₹549</span>
+        <span class="price-old">₹899</span>
+        <span class="price-off">39% OFF</span>
+      </div>
+
+      <div class="detail-divider"></div>
+
+      <div class="option-label">Select Size</div>
+      <div class="size-options">
+        <button class="size-btn" onclick="selectSize(this)">3–4 Yrs</button>
+        <button class="size-btn active" onclick="selectSize(this)">4–5 Yrs</button>
+        <button class="size-btn" onclick="selectSize(this)">5–6 Yrs</button>
+        <button class="size-btn" onclick="selectSize(this)">6–7 Yrs</button>
+        <button class="size-btn" onclick="selectSize(this)">7–8 Yrs</button>
+        <button class="size-btn" onclick="selectSize(this)">8–9 Yrs</button>
+      </div>
+
+      <div class="option-label">Select Color</div>
+      <div class="color-options">
+        <div class="color-dot active" style="background:#FFB3C6;" onclick="selectColor(this)"></div>
+        <div class="color-dot" style="background:#B3D4FF;" onclick="selectColor(this)"></div>
+        <div class="color-dot" style="background:#B3F0D4;" onclick="selectColor(this)"></div>
+        <div class="color-dot" style="background:#FFE0A0;" onclick="selectColor(this)"></div>
+        <div class="color-dot" style="background:#D4B3FF;" onclick="selectColor(this)"></div>
+      </div>
+
+      <div class="stock-badge">✅ In Stock – Only 12 left!</div>
+
+      <div class="detail-actions">
+        <button class="btn-cart" onclick="addToCart('Girls Floral Frock');navigate('cart')">🛒 Add to Cart</button>
+        <button class="btn-wishlist" onclick="addToWishlist()">🤍</button>
+      </div>
+
+      <div class="product-specs">
+        <div class="spec-row"><span class="spec-key">Fabric</span><span class="spec-val">100% Pure Cotton</span></div>
+        <div class="spec-row"><span class="spec-key">Occasion</span><span class="spec-val">Daily Wear / Outing</span></div>
+        <div class="spec-row"><span class="spec-key">Care</span><span class="spec-val">Machine Wash Cold</span></div>
+        <div class="spec-row"><span class="spec-key">Age Group</span><span class="spec-val">3–9 Years</span></div>
+        <div class="spec-row"><span class="spec-key">Comfort Level</span><span class="spec-val">⭐ Ultra Soft</span></div>
+        <div class="spec-row"><span class="spec-key">Brand</span><span class="spec-val">Spanco Kidswear</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Related Products -->
+  <div style="padding:0 5% 64px;">
+    <div class="section-header" style="margin-bottom:28px;">
+      <h2>You May Also <span>Like</span></h2>
+    </div>
+    <div class="products-grid" id="related-grid"></div>
+  </div>
+
+  <div style="text-align:center;padding:24px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear — Made with ❤️ for Kids across India
+  </div>
+</div>
+
+<!-- ===================== CART PAGE ===================== -->
+<div id="page-cart" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > <span>Cart</span></div>
+    <h1>Shopping Cart 🛒</h1>
+  </div>
+  <div class="cart-layout">
+    <div id="cart-items-container"></div>
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <div class="coupon-row">
+        <input class="coupon-input" type="text" placeholder="Enter coupon code" id="coupon-input">
+        <button class="coupon-btn" onclick="applyCoupon()">Apply</button>
+      </div>
+      <div id="savings-info"></div>
+      <div class="summary-row"><span class="label">Subtotal (3 items)</span><span>₹1,547</span></div>
+      <div class="summary-row"><span class="label">Discount</span><span style="color:var(--accent)">– ₹200</span></div>
+      <div class="summary-row"><span class="label">Delivery Charges</span><span style="color:var(--accent)">FREE</span></div>
+      <div class="summary-row total"><span>Total Amount</span><span>₹1,347</span></div>
+      <button class="btn-primary" style="width:100%;margin-top:20px;padding:14px;font-size:1rem;" onclick="navigate('checkout')">Proceed to Checkout →</button>
+      <div style="text-align:center;margin-top:12px;">
+        <a onclick="navigate('shop')" style="color:var(--text-muted);font-size:0.85rem;cursor:pointer;text-decoration:underline;">Continue Shopping</a>
+      </div>
+      <div style="display:flex;justify-content:center;gap:12px;margin-top:16px;font-size:1.4rem;">
+        💳 📱 🏦 🔒
+      </div>
+      <div style="text-align:center;color:var(--text-light);font-size:0.78rem;margin-top:4px;">Secured by Razorpay • SSL Encrypted</div>
+    </div>
+  </div>
+  <div style="text-align:center;padding:24px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== CHECKOUT PAGE ===================== -->
+<div id="page-checkout" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > Cart > <span>Checkout</span></div>
+    <h1>Secure Checkout 🔒</h1>
+  </div>
+  <div class="checkout-layout">
+    <div>
+      <!-- Address -->
+      <div class="checkout-section">
+        <h3><span class="step-num">1</span> Delivery Address</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input class="form-input" type="text" placeholder="Priya Sharma" value="Priya Sharma">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Mobile Number</label>
+            <input class="form-input" type="tel" placeholder="+91 9876543210" value="+91 9876543210">
+          </div>
+          <div class="form-group full">
+            <label class="form-label">Flat / House No / Building</label>
+            <input class="form-input" type="text" placeholder="102, Sunshine Apartments">
+          </div>
+          <div class="form-group full">
+            <label class="form-label">Street / Locality</label>
+            <input class="form-input" type="text" placeholder="MG Road, Koregaon Park">
+          </div>
+          <div class="form-group">
+            <label class="form-label">City</label>
+            <input class="form-input" type="text" placeholder="Pune">
+          </div>
+          <div class="form-group">
+            <label class="form-label">State</label>
+            <input class="form-input" type="text" placeholder="Maharashtra">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Pincode</label>
+            <input class="form-input" type="text" placeholder="411001">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Address Type</label>
+            <select class="form-input">
+              <option>Home</option>
+              <option>Office</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment -->
+      <div class="checkout-section">
+        <h3><span class="step-num">2</span> Payment Method</h3>
+        <div class="payment-options">
+          <div class="payment-option selected" onclick="selectPayment(this)">
+            <span class="payment-icon">📱</span>
+            <div>
+              <div class="payment-name">UPI Payment</div>
+              <div class="payment-desc">Google Pay, PhonePe, Paytm, BHIM</div>
+            </div>
+            <div class="payment-radio"></div>
+          </div>
+          <div class="payment-option" onclick="selectPayment(this)">
+            <span class="payment-icon">💳</span>
+            <div>
+              <div class="payment-name">Credit / Debit Card</div>
+              <div class="payment-desc">Visa, Mastercard, RuPay</div>
+            </div>
+            <div class="payment-radio"></div>
+          </div>
+          <div class="payment-option" onclick="selectPayment(this)">
+            <span class="payment-icon">🏦</span>
+            <div>
+              <div class="payment-name">Net Banking</div>
+              <div class="payment-desc">All major banks supported</div>
+            </div>
+            <div class="payment-radio"></div>
+          </div>
+          <div class="payment-option" onclick="selectPayment(this)">
+            <span class="payment-icon">📦</span>
+            <div>
+              <div class="payment-name">Cash on Delivery</div>
+              <div class="payment-desc">Pay when you receive your order</div>
+            </div>
+            <div class="payment-radio"></div>
+          </div>
+        </div>
+        <div style="background:var(--accent-light);border-radius:var(--radius-sm);padding:12px 16px;margin-top:16px;font-size:0.85rem;color:#0A7A50;font-weight:600;">
+          🔒 Powered by Razorpay – 100% Secure & Encrypted
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Summary -->
+    <div>
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div style="margin-bottom:16px;">
+          <div style="display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--border);">
+            <div style="font-size:2rem;width:48px;height:48px;background:var(--primary-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;">👗</div>
+            <div style="flex:1;"><div style="font-weight:600;font-size:0.9rem;">Girls Floral Frock</div><div style="font-size:0.8rem;color:var(--text-muted);">4–5 Yrs • Pink</div></div>
+            <div style="font-weight:700;font-size:0.9rem;">₹549</div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--border);">
+            <div style="font-size:2rem;width:48px;height:48px;background:var(--sky-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;">👕</div>
+            <div style="flex:1;"><div style="font-weight:600;font-size:0.9rem;">Boys Denim Shirt</div><div style="font-size:0.8rem;color:var(--text-muted);">6–7 Yrs • Blue • Qty: 2</div></div>
+            <div style="font-weight:700;font-size:0.9rem;">₹798</div>
+          </div>
+        </div>
+        <div class="savings-badge">🎉 You're saving ₹200 on this order!</div>
+        <div class="summary-row"><span class="label">Subtotal</span><span>₹1,547</span></div>
+        <div class="summary-row"><span class="label">Discount</span><span style="color:var(--accent)">–₹200</span></div>
+        <div class="summary-row"><span class="label">Delivery</span><span style="color:var(--accent)">FREE</span></div>
+        <div class="summary-row total"><span>Total Payable</span><span>₹1,347</span></div>
+        <button class="btn-primary" style="width:100%;margin-top:20px;padding:16px;font-size:1.05rem;" onclick="placeOrder()">
+          🎉 Place Order – ₹1,347
+        </button>
+        <div style="text-align:center;color:var(--text-light);font-size:0.78rem;margin-top:12px;">
+          By placing the order, you agree to our Terms & Privacy Policy
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;padding:24px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== ORDER SUCCESS PAGE ===================== -->
+<div id="page-success" class="page">
+  <div class="success-page">
+    <div class="success-icon">🎉</div>
+    <h2>Order Placed Successfully!</h2>
+    <p>Yay! Your little one's new outfits are on their way. We'll notify you once your order is shipped!</p>
+    <div class="order-id-badge">Order ID: #SKW2025051234</div>
+    <br>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+      <button class="btn-primary" onclick="navigate('tracking')">📦 Track Order</button>
+      <button class="btn-secondary" onclick="navigate('shop')">Continue Shopping</button>
+    </div>
+    <div style="margin-top:40px;background:white;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-align:left;max-width:500px;margin-left:auto;margin-right:auto;">
+      <div style="font-weight:700;margin-bottom:16px;font-family:var(--font-display);font-size:1.1rem;">Delivery Timeline</div>
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:0.88rem;"><span style="color:var(--accent);">✅</span> Order Confirmed</div>
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:0.88rem;color:var(--text-muted)"><span>📦</span> Packing: 1-2 Business Days</div>
+      <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;font-size:0.88rem;color:var(--text-muted)"><span>🚚</span> Shipping: 2-3 Business Days</div>
+      <div style="display:flex;gap:8px;align-items:center;font-size:0.88rem;color:var(--text-muted)"><span>🏠</span> Estimated Delivery: May 10-12, 2025</div>
+    </div>
+  </div>
+  <div style="text-align:center;padding:24px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== ORDER TRACKING PAGE ===================== -->
+<div id="page-tracking" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > Dashboard > <span>Track Order</span></div>
+    <h1>Track Your Order 📦</h1>
+  </div>
+  <div style="padding:40px 5%;max-width:800px;">
+    <div style="background:white;border-radius:var(--radius);padding:20px 24px;box-shadow:var(--shadow);margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div style="font-weight:700;font-size:1.1rem;font-family:var(--font-display);">Order #SKW2025051234</div>
+        <div style="color:var(--text-muted);font-size:0.85rem;">Placed on May 5, 2025 • 3 items</div>
+      </div>
+      <div style="background:var(--secondary-light);color:#8B5E00;padding:8px 16px;border-radius:var(--radius-pill);font-weight:700;font-size:0.85rem;">🚚 In Transit</div>
+    </div>
+
+    <div class="tracking-card">
+      <div style="font-weight:700;font-size:1.1rem;font-family:var(--font-display);margin-bottom:24px;">Shipment Journey</div>
+      <div class="tracking-steps">
+        <div class="tracking-step">
+          <div class="step-icon done">✅</div>
+          <div class="step-content">
+            <div class="step-title">Order Placed</div>
+            <div class="step-date">May 5, 2025 • 2:30 PM</div>
+            <div class="step-desc">Your order has been received and confirmed</div>
+          </div>
+        </div>
+        <div class="tracking-step">
+          <div class="step-icon done">📦</div>
+          <div class="step-content">
+            <div class="step-title">Packed & Ready</div>
+            <div class="step-date">May 6, 2025 • 10:15 AM</div>
+            <div class="step-desc">Items packed and quality checked at our warehouse</div>
+          </div>
+        </div>
+        <div class="tracking-step">
+          <div class="step-icon active">🚚</div>
+          <div class="step-content">
+            <div class="step-title">Shipped</div>
+            <div class="step-date">May 6, 2025 • 4:00 PM</div>
+            <div class="step-desc">Package handed over to Delhivery Express. AWB: DL9876543</div>
+          </div>
+        </div>
+        <div class="tracking-step">
+          <div class="step-icon">🛵</div>
+          <div class="step-content">
+            <div class="step-title">Out for Delivery</div>
+            <div class="step-date">Expected: May 10, 2025</div>
+            <div class="step-desc">Our delivery partner will reach your doorstep</div>
+          </div>
+        </div>
+        <div class="tracking-step">
+          <div class="step-icon">🏠</div>
+          <div class="step-content">
+            <div class="step-title">Delivered</div>
+            <div class="step-date">Expected: May 10–12, 2025</div>
+            <div class="step-desc">Package delivered successfully</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <button class="btn-secondary" onclick="navigate('dashboard')">← Back to Dashboard</button>
+      <button class="btn-primary" onclick="showToast('📞 Connecting to support...')">Need Help?</button>
+    </div>
+  </div>
+  <div style="text-align:center;padding:32px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:40px;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== AUTH PAGE ===================== -->
+<div id="page-auth" class="page">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">🧸 SpancoKidswear</div>
+      <div class="auth-sub">Welcome! Sign in to your account</div>
+      <div class="auth-tabs">
+        <button class="auth-tab active" onclick="switchTab(this,'login')">Login</button>
+        <button class="auth-tab" onclick="switchTab(this,'signup')">Sign Up</button>
+      </div>
+      <div id="login-form" class="auth-form">
+        <div class="form-group">
+          <label class="form-label">Email / Mobile</label>
+          <input class="form-input" type="text" placeholder="Enter email or phone">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-input" type="password" placeholder="Enter password">
+        </div>
+        <div style="display:flex;justify-content:flex-end;">
+          <a style="font-size:0.82rem;color:var(--primary);cursor:pointer;font-weight:600;" onclick="showToast('📱 OTP sent to your mobile!')">Forgot Password?</a>
+        </div>
+        <button class="btn-primary" onclick="loginUser()" style="width:100%;padding:14px;">Login →</button>
+        <div class="divider">or continue with</div>
+        <div class="social-auth">
+          <button class="social-auth-btn" onclick="showToast('📱 Google login coming soon!')">🔍 Google</button>
+          <button class="social-auth-btn" onclick="showToast('📱 OTP sent!')">📱 OTP</button>
+        </div>
+      </div>
+      <div id="signup-form" class="auth-form" style="display:none;">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input class="form-input" type="text" placeholder="Priya Sharma">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mobile Number</label>
+          <input class="form-input" type="tel" placeholder="+91 98765 43210">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-input" type="email" placeholder="priya@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-input" type="password" placeholder="Create a password">
+        </div>
+        <button class="btn-primary" onclick="loginUser()" style="width:100%;padding:14px;">Create Account →</button>
+        <div class="divider">or</div>
+        <button class="social-auth-btn" onclick="showToast('📱 OTP sent to mobile!')">📱 Sign Up with OTP</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== DASHBOARD PAGE ===================== -->
+<div id="page-dashboard" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > <span>My Account</span></div>
+    <h1>My Account 👤</h1>
+  </div>
+  <div class="dashboard-layout">
+    <div class="dashboard-sidebar">
+      <div class="user-avatar">👩</div>
+      <div class="user-name">Priya Sharma</div>
+      <div class="user-email">priya.sharma@email.com</div>
+      <ul class="dash-nav">
+        <li><a class="active">📦 My Orders</a></li>
+        <li><a onclick="navigate('tracking')">🚚 Track Order</a></li>
+        <li><a onclick="navigate('wishlist')">🤍 Wishlist</a></li>
+        <li><a>📍 Saved Addresses</a></li>
+        <li><a onclick="showToast('Profile settings page coming soon!')">⚙️ Profile Settings</a></li>
+        <li><a onclick="showToast('Notifications settings page coming soon!')">🔔 Notifications</a></li>
+        <li><a onclick="logoutUser()" style="color:var(--primary);">🚪 Logout</a></li>
+      </ul>
+    </div>
+    <div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-bottom:28px;">
+        <div style="background:var(--primary-light);border-radius:var(--radius);padding:20px;text-align:center;">
+          <div style="font-size:2rem;margin-bottom:6px;">📦</div>
+          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--primary);">8</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Total Orders</div>
+        </div>
+        <div style="background:var(--accent-light);border-radius:var(--radius);padding:20px;text-align:center;">
+          <div style="font-size:2rem;margin-bottom:6px;">🚚</div>
+          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--accent);">1</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">In Transit</div>
+        </div>
+        <div style="background:var(--secondary-light);border-radius:var(--radius);padding:20px;text-align:center;">
+          <div style="font-size:2rem;margin-bottom:6px;">🤍</div>
+          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--secondary);">5</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Wishlist Items</div>
+        </div>
+        <div style="background:var(--purple-light);border-radius:var(--radius);padding:20px;text-align:center;">
+          <div style="font-size:2rem;margin-bottom:6px;">💰</div>
+          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--purple);">₹240</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Savings</div>
+        </div>
+      </div>
+
+      <div style="font-family:var(--font-display);font-weight:700;font-size:1.1rem;margin-bottom:16px;">Recent Orders</div>
+      
+      <div style="background:white;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;">
+        <div style="display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1.5px solid var(--border);">
+          <div style="font-size:2rem;width:52px;height:52px;background:var(--primary-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;">👗</div>
+          <div style="flex:1;">
+            <div style="font-weight:700;font-size:0.95rem;">Girls Floral Summer Frock + 2 more</div>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Ordered: May 5, 2025 • ₹1,347</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-direction:column;align-items:flex-end;">
+            <div style="background:var(--secondary-light);color:#8B5E00;padding:4px 12px;border-radius:var(--radius-pill);font-size:0.78rem;font-weight:700;">🚚 In Transit</div>
+            <button class="btn-secondary" style="font-size:0.78rem;padding:6px 14px;" onclick="navigate('tracking')">Track</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1.5px solid var(--border);">
+          <div style="font-size:2rem;width:52px;height:52px;background:var(--sky-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;">🥻</div>
+          <div style="flex:1;">
+            <div style="font-weight:700;font-size:0.95rem;">Boys Kurta Pyjama Set</div>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Ordered: Apr 20, 2025 • ₹899</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-direction:column;align-items:flex-end;">
+            <div style="background:var(--accent-light);color:#0A7A50;padding:4px 12px;border-radius:var(--radius-pill);font-size:0.78rem;font-weight:700;">✅ Delivered</div>
+            <button class="btn-secondary" style="font-size:0.78rem;padding:6px 14px;" onclick="showToast('⭐ Review submitted! Thanks!')">Review</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:16px;padding:16px 20px;">
+          <div style="font-size:2rem;width:52px;height:52px;background:var(--accent-light);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;">👶</div>
+          <div style="flex:1;">
+            <div style="font-weight:700;font-size:0.95rem;">Newborn Gift Set (5 Pcs)</div>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Ordered: Apr 1, 2025 • ₹1,249</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-direction:column;align-items:flex-end;">
+            <div style="background:var(--accent-light);color:#0A7A50;padding:4px 12px;border-radius:var(--radius-pill);font-size:0.78rem;font-weight:700;">✅ Delivered</div>
+            <button class="btn-secondary" style="font-size:0.78rem;padding:6px 14px;" onclick="showToast('↩️ Return request raised!')">Return</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;padding:32px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;margin-top:40px;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== WISHLIST PAGE ===================== -->
+<div id="page-wishlist" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > <span>Wishlist</span></div>
+    <h1>My Wishlist 🤍</h1>
+  </div>
+  <div style="padding:40px 5%;">
+    <div class="products-grid" id="wishlist-grid"></div>
+  </div>
+  <div style="text-align:center;padding:24px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear
+  </div>
+</div>
+
+<!-- ===================== ABOUT PAGE ===================== -->
+<div id="page-about" class="page">
+  <div class="about-hero">
+    <div class="section-tag">Our Story</div>
+    <h1 style="font-family:var(--font-display);font-size:3rem;font-weight:800;margin-bottom:16px;">Where Comfort Meets <span style="color:var(--primary);">Cuteness</span> ✨</h1>
+    <p style="max-width:600px;margin:0 auto;color:var(--text-muted);font-size:1.05rem;line-height:1.8;">Founded with love by parents, for parents. Spanco Kidswear was born from the belief that every child deserves clothing that's not just adorable but safe, comfortable, and affordable.</p>
+  </div>
+
+  <div class="section">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1000px;margin:0 auto;">
+      <div>
+        <div class="section-tag">Our Journey</div>
+        <h2 style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-bottom:16px;">From a Small Dream to 50,000+ Happy Families</h2>
+        <p style="color:var(--text-muted);line-height:1.8;margin-bottom:16px;">Spanco Kidswear started in 2018 from a small workshop in Maharashtra. Our founder, a mother of two, couldn't find affordable yet quality clothing for her children. So she decided to create it herself.</p>
+        <p style="color:var(--text-muted);line-height:1.8;margin-bottom:16px;">Today, we partner with 200+ skilled artisans across India, using only the finest cotton and handloom fabrics. Every stitch is made with love and every design is tested for safety.</p>
+        <p style="color:var(--text-muted);line-height:1.8;">We deliver to 500+ cities across India and have served over 50,000 families – and we're just getting started! 🚀</p>
+      </div>
+      <div style="background:linear-gradient(135deg,#FFF0F4,#FFF8E8);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;font-size:8rem;">
+        🧵
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="background:var(--bg);padding-top:64px;padding-bottom:64px;">
+    <div class="section-header">
+      <h2>Our <span>Values</span></h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">🌿</div>
+        <div class="value-title">Pure & Safe Materials</div>
+        <div class="value-desc">100% cotton fabrics, free from harmful dyes and chemicals. Safe for the most sensitive baby skin.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">💰</div>
+        <div class="value-title">Affordable for All</div>
+        <div class="value-desc">Great quality doesn't have to break the bank. We offer premium kidswear at prices every family can afford.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🎨</div>
+        <div class="value-title">Designs That Delight</div>
+        <div class="value-desc">200+ unique designs updated every season. Trendy, vibrant and fun — kids love to wear them!</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🤝</div>
+        <div class="value-title">Supporting Artisans</div>
+        <div class="value-desc">We directly work with 200+ local weavers and artisans, helping preserve India's rich textile heritage.</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:linear-gradient(135deg,var(--primary),var(--primary-dark));padding:64px 5%;text-align:center;">
+    <h2 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:white;margin-bottom:16px;">Ready to Dress Your Little One? 👶</h2>
+    <p style="color:rgba(255,255,255,0.85);margin-bottom:28px;">Explore our latest collections and find the perfect outfit today!</p>
+    <button class="btn-primary" style="background:var(--secondary);color:var(--text);font-size:1.05rem;padding:14px 32px;" onclick="navigate('shop')">Shop Now →</button>
+  </div>
+
+  <div style="text-align:center;padding:32px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear — Made with ❤️ for Kids across India
+  </div>
+</div>
+
+<!-- ===================== CONTACT PAGE ===================== -->
+<div id="page-contact" class="page">
+  <div class="page-header-inner">
+    <div class="breadcrumb">Home > <span>Contact</span></div>
+    <h1>Get in Touch 💬</h1>
+    <p style="color:var(--text-muted);margin-top:8px;">We'd love to hear from you! Reach out for orders, queries, or just to say hi 😊</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h2>We're Here for You</h2>
+      <p>Whether you have a question about your order, need sizing help, or want to become a reseller — our team is happy to help!</p>
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div class="contact-item-text">
+          <h4>Phone / WhatsApp</h4>
+          <p>+91 98765 43210</p>
+          <p style="color:var(--accent);font-size:0.8rem;margin-top:2px;">Mon–Sat: 9 AM – 7 PM</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon" style="background:var(--accent-light)">📧</div>
+        <div class="contact-item-text">
+          <h4>Email</h4>
+          <p>support@spancokidswear.in</p>
+          <p style="color:var(--accent);font-size:0.8rem;margin-top:2px;">Response within 24 hours</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon" style="background:var(--sky-light)">📍</div>
+        <div class="contact-item-text">
+          <h4>Our Address</h4>
+          <p>Spanco Kidswear, Shop No. 14,<br>Cloth Market, Nagpur – 440002,<br>Maharashtra, India</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon" style="background:var(--secondary-light)">⏰</div>
+        <div class="contact-item-text">
+          <h4>Business Hours</h4>
+          <p>Monday – Saturday: 9 AM – 7 PM</p>
+          <p>Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="map-placeholder" onclick="showToast('🗺️ Opening Google Maps...')">
+        🗺️ Click to Open Location
+      </div>
+    </div>
+    <div>
+      <div class="contact-form-card">
+        <h3>Send Us a Message ✉️</h3>
+        <div class="auth-form">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input class="form-input" type="text" placeholder="Your Name">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input class="form-input" type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input class="form-input" type="tel" placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <select class="form-input">
+              <option>Order Query</option>
+              <option>Return / Exchange</option>
+              <option>Bulk / Wholesale Inquiry</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Your Message</label>
+            <textarea class="form-input" rows="5" placeholder="Write your message here..." style="resize:vertical;"></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%;padding:14px;" onclick="showToast('✅ Message sent! We will reply within 24 hours.')">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--bg);padding:40px 5%;text-align:center;">
+    <div style="font-family:var(--font-display);font-size:1.3rem;font-weight:700;margin-bottom:16px;">Follow Us on Social Media</div>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <button class="btn-secondary" onclick="showToast('📸 Opening Instagram...')">📸 Instagram</button>
+      <button class="btn-secondary" onclick="showToast('💬 Opening WhatsApp...')">💬 WhatsApp</button>
+      <button class="btn-secondary" onclick="showToast('👍 Opening Facebook...')">👍 Facebook</button>
+      <button class="btn-secondary" onclick="showToast('▶️ Opening YouTube...')">▶️ YouTube</button>
+    </div>
+  </div>
+
+  <div style="text-align:center;padding:32px;background:var(--text);color:rgba(255,255,255,0.5);font-size:0.85rem;">
+    © 2025 Spanco Kidswear — Made with ❤️ for Kids across India
+  </div>
+</div>
+
+<!-- ==================== JS ==================== -->
+<script>
+  // ===== Product Data =====
+  const products = [
+    { id:1, name:'Girls Floral Frock', sub:'Cotton • 3–9 Yrs', price:549, old:899, emoji:'👗', color:'pink', badge:'sale', badgeTxt:'39% OFF' },
+    { id:2, name:'Boys Kurta Pyjama', sub:'Handloom Cotton • 2–12 Yrs', price:699, old:999, emoji:'🥻', color:'yellow', badge:'hot', badgeTxt:'Best Seller' },
+    { id:3, name:'Newborn Gift Set (5 Pcs)', sub:'Organic Cotton • 0–12 Months', price:999, old:1499, emoji:'👶', color:'green', badge:'sale', badgeTxt:'33% OFF' },
+    { id:4, name:'Party Wear Lehenga', sub:'Handloom • 3–10 Yrs', price:1199, old:1899, emoji:'🎀', color:'pink', badge:'new', badgeTxt:'New' },
+    { id:5, name:'Boys Denim Shirt', sub:'Cotton Blend • 4–14 Yrs', price:399, old:599, emoji:'👕', color:'blue', badge:'sale', badgeTxt:'33% OFF' },
+    { id:6, name:'Girls Pyjama Set', sub:'100% Cotton • 2–10 Yrs', price:349, old:499, emoji:'🌙', color:'purple', badge:'', badgeTxt:'' },
+    { id:7, name:'Boys Shorts Set', sub:'Cotton • 1–8 Yrs', price:299, old:449, emoji:'🩳', color:'orange', badge:'hot', badgeTxt:'Hot' },
+    { id:8, name:'Girls Ethnic Salwar', sub:'Handloom • 4–14 Yrs', price:849, old:1199, emoji:'🌸', color:'pink', badge:'new', badgeTxt:'New' },
+    { id:9, name:'Newborn Romper', sub:'Organic Cotton • 0–6 Months', price:249, old:399, emoji:'🐣', color:'green', badge:'sale', badgeTxt:'38% OFF' },
+    { id:10, name:'Boys Ethnic Sherwani', sub:'Handloom • 2–12 Yrs', price:1499, old:2199, emoji:'👘', color:'yellow', badge:'hot', badgeTxt:'Festival Pick' },
+    { id:11, name:'Girls Tutu Dress', sub:'Cotton • 1–7 Yrs', price:499, old:699, emoji:'💃', color:'purple', badge:'new', badgeTxt:'New Arrival' },
+    { id:12, name:'Boys Track Suit', sub:'Cotton Fleece • 3–12 Yrs', price:649, old:899, emoji:'🧥', color:'blue', badge:'', badgeTxt:'' },
+  ];
+
+  let cartItems = [
+    { ...products[0], qty: 1 },
+    { ...products[4], qty: 2 },
+    { ...products[2], qty: 1 },
+  ];
+
+  let wishlistItems = [products[3], products[7]];
+  let cartCount = 3;
+  let wishlistCount = 2;
+  let isLoggedIn = false;
+
+  // ===== Render Products =====
+  function renderProductCard(p, extraClass='') {
+    const badgeHtml = p.badge ? `<div class="product-badge ${p.badge}">${p.badgeTxt}</div>` : '';
+    const discount = p.old ? Math.round((1 - p.price/p.old)*100) : 0;
+    const offHtml = discount > 0 ? `<span class="price-off">${discount}% OFF</span>` : '';
+    const oldHtml = p.old ? `<span class="price-old">₹${p.old}</span>` : '';
+    return `
+      <div class="product-card ${extraClass}" onclick="navigate('product')">
+        <div class="product-img ${p.color}">
+          ${badgeHtml}
+          <button class="wishlist-btn" onclick="event.stopPropagation();addToWishlist()">🤍</button>
+          <span>${p.emoji}</span>
+        </div>
+        <div class="product-info">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <div class="product-name">${p.name}</div>
+          <div class="product-sub">${p.sub}</div>
+          <div class="product-price">
+            <span class="price-new">₹${p.price}</span>
+            ${oldHtml}
+            ${offHtml}
+          </div>
+          <div class="product-actions">
+            <button class="add-to-cart" onclick="event.stopPropagation();addToCart('${p.name}')">🛒 Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderProductGrid(containerId, list) {
+    const el = document.getElementById(containerId);
+    if (el) el.innerHTML = list.map(p => renderProductCard(p)).join('');
+  }
+
+  // ===== Init =====
+  renderProductGrid('trending-grid', products.slice(0,8));
+  renderProductGrid('hot-grid', products.slice(4,8));
+  renderProductGrid('shop-grid', products);
+  renderProductGrid('related-grid', products.slice(0,4));
+  renderProductGrid('wishlist-grid', wishlistItems);
+
+  // ===== Cart Render =====
+  function renderCart() {
+    const container = document.getElementById('cart-items-container');
+    if (!container) return;
+    if (cartItems.length === 0) {
+      container.innerHTML = `
+        <div class="empty-cart">
+          <div class="emoji">🛒</div>
+          <h3>Your Cart is Empty!</h3>
+          <p>Looks like you haven't added any products yet. Explore our collections!</p>
+          <button class="btn-primary" onclick="navigate('shop')">Start Shopping →</button>
+        </div>
+      `;
+      return;
+    }
+    container.innerHTML = cartItems.map((item, i) => `
+      <div class="cart-item">
+        <div class="cart-item-img ${item.color}">${item.emoji}</div>
+        <div class="cart-item-info">
+          <div class="cart-item-name">${item.name}</div>
+          <div class="cart-item-meta">${item.sub} • Size: M • Color: Pink</div>
+          <div class="product-price">
+            <span class="price-new">₹${item.price}</span>
+            ${item.old ? `<span class="price-old">₹${item.old}</span>` : ''}
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px;">
+          <button class="remove-btn" onclick="removeCartItem(${i})">✕</button>
+          <div class="qty-control">
+            <button class="qty-btn" onclick="updateQty(${i},-1)">−</button>
+            <span class="qty-num">${item.qty}</span>
+            <button class="qty-btn" onclick="updateQty(${i},1)">+</button>
+          </div>
+          <div style="font-weight:700;font-size:0.95rem;color:var(--primary);">₹${item.price * item.qty}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function updateQty(i, delta) {
+    cartItems[i].qty = Math.max(1, cartItems[i].qty + delta);
+    renderCart();
+  }
+
+  function removeCartItem(i) {
+    cartItems.splice(i, 1);
+    cartCount = Math.max(0, cartCount - 1);
+    updateBadges();
+    renderCart();
+    showToast('🗑️ Item removed from cart');
+  }
+
+  // ===== Navigation =====
+  function navigate(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    const target = document.getElementById('page-' + page);
+    if (target) {
+      target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    if (page === 'cart') renderCart();
+    if (page === 'auth' && isLoggedIn) navigate('dashboard');
+    if (page === 'dashboard' && !isLoggedIn) navigate('auth');
+  }
+
+  // ===== Add to Cart =====
+  function addToCart(name) {
+    cartCount++;
+    updateBadges();
+    showToast('🛒 "' + name + '" added to cart!');
+  }
+
+  function addToWishlist() {
+    wishlistCount++;
+    updateBadges();
+    showToast('🤍 Added to wishlist!');
+  }
+
+  function updateBadges() {
+    const cb = document.getElementById('cart-badge');
+    const wb = document.getElementById('wishlist-badge');
+    if (cb) cb.textContent = cartCount;
+    if (wb) wb.textContent = wishlistCount;
+  }
+
+  // ===== Auth =====
+  function loginUser() {
+    isLoggedIn = true;
+    const btn = document.getElementById('auth-btn');
+    if (btn) btn.textContent = 'My Account';
+    if (btn) btn.onclick = () => navigate('dashboard');
+    showToast('👋 Welcome back, Priya! You are logged in.');
+    setTimeout(() => navigate('home'), 500);
+  }
+
+  function logoutUser() {
+    isLoggedIn = false;
+    const btn = document.getElementById('auth-btn');
+    if (btn) { btn.textContent = 'Login'; btn.onclick = () => navigate('auth'); }
+    showToast('👋 Logged out successfully!');
+    navigate('home');
+  }
+
+  // ===== Checkout =====
+  function placeOrder() {
+    showToast('✅ Order placed! Payment processing...');
+    setTimeout(() => navigate('success'), 800);
+  }
+
+  // ===== Coupon =====
+  function applyCoupon() {
+    const val = document.getElementById('coupon-input').value.trim().toUpperCase();
+    const info = document.getElementById('savings-info');
+    if (val === 'SPANCO10' || val === 'KIDS20' || val === 'FIRST10') {
+      if (info) info.innerHTML = `<div class="savings-badge">🎉 Coupon "${val}" applied! You saved ₹154 extra!</div>`;
+      showToast('🎉 Coupon applied successfully!');
+    } else if (val) {
+      showToast('❌ Invalid coupon code. Try SPANCO10 or KIDS20');
+    }
+  }
+
+  // ===== Product Detail Interactions =====
+  function selectThumb(el, emoji, color) {
+    document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    const main = document.getElementById('main-img');
+    if (main) {
+      main.textContent = emoji;
+      main.className = 'main-image ' + color;
+    }
+  }
+
+  function selectSize(el) {
+    document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  function selectColor(el) {
+    document.querySelectorAll('.color-dot').forEach(d => d.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  // ===== Payment Selection =====
+  function selectPayment(el) {
+    document.querySelectorAll('.payment-option').forEach(o => o.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+
+  // ===== Filter Chips =====
+  document.querySelectorAll('.filter-chip').forEach(chip => {
+    chip.addEventListener('click', function() {
+      const siblings = this.parentElement.querySelectorAll('.filter-chip');
+      siblings.forEach(s => s.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // ===== Auth Tabs =====
+  function switchTab(el, form) {
+    document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    const login = document.getElementById('login-form');
+    const signup = document.getElementById('signup-form');
+    if (form === 'login') {
+      if (login) login.style.display = 'flex';
+      if (signup) signup.style.display = 'none';
+    } else {
+      if (login) login.style.display = 'none';
+      if (signup) signup.style.display = 'flex';
+    }
+  }
+
+  // ===== Toast =====
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    const m = document.getElementById('toast-msg');
+    if (t && m) {
+      m.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._to);
+      t._to = setTimeout(() => t.classList.remove('show'), 3000);
+    }
+  }
+
+  // ===== Hero Slider Dots =====
+  const heroContent = [
+    { badge:'🎉 Summer Sale – Upto 50% OFF', h1:'Dress Your Little <em>Stars</em> in Pure Comfort', p:'Premium cotton & handloom clothing crafted for babies to teens.' },
+    { badge:'🌟 New Collection', h1:'Ethnic Wear for Little <em>Royals</em>', p:'Exquisite handloom kurtas and lehengas for festivals and celebrations.' },
+    { badge:'👶 Newborn Special', h1:'Gentle on Baby\'s <em>Soft Skin</em>', p:'Organic cotton rompers and gift sets for your precious newborn.' },
+  ];
+  let currentSlide = 0;
+  document.querySelectorAll('.dot').forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      currentSlide = i;
+      document.querySelectorAll('.dot').forEach((d,j) => d.classList.toggle('active', j===i));
+    });
+  });
+  setInterval(() => {
+    currentSlide = (currentSlide + 1) % 3;
+    document.querySelectorAll('.dot').forEach((d,j) => d.classList.toggle('active', j===currentSlide));
+  }, 4000);
+</script>
+</body>
+</html>
